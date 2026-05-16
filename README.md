@@ -1,16 +1,67 @@
-# React + Vite
+# Coffee Shop Admin Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based single-page application for managing a coffee product catalog. Administrators can view store information, browse coffee products, add new products, edit prices, and delete products. The app uses React Router for client-side routing, Tailwind CSS for styling, and localStorage for data persistence.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Landing page with store information card
+- Product listing page with search and fixed sidebar
+- Add new coffee product via modal form
+- Edit product price on product detail page
+- Delete products with custom confirmation modal
+- Responsive design with Tailwind CSS
+- Full CRUD operations (Create, Read, Update, Delete)
+- Custom React hook for product state management
+- Client-side routing with React Router
+- Basic test example for the Home page
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- React Router DOM 7
+- Tailwind CSS 4
+- React Icons
+- Vite
+- Vitest + React Testing Library
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+## Folder Structure
+
+src/
+├── components/
+│   ├── layout/
+│   │   ├── Header.jsx
+│   │   └── Sidebar.jsx
+│   ├── AdminModal.jsx
+│   ├── Coffeecard.jsx
+│   └── ConfirmModal.jsx
+├── hooks/
+│   └── Useproducts.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── Shop.jsx
+│   └── Coffee.jsx
+├── services/
+│   └── Productservice.jsx
+├── __tests__/
+│   └── Home.test.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+
+## Conclusion
+This code was written by Christian.
